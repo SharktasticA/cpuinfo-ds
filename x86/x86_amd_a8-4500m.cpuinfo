@@ -17,9 +17,6 @@ fpu     : yes
 fpu_exception   : yes
 cpuid level : 13
 wp      : yes
-.
-.
-.
 
 processor   : 1
 vendor_id   : AuthenticAMD
@@ -62,7 +59,6 @@ fpu_exception   : yes
 cpuid level : 13
 wp      : yes
 
-
 processor   : 3
 vendor_id   : AuthenticAMD
 cpu family  : 21
@@ -82,3 +78,4 @@ fpu     : yes
 fpu_exception   : yes
 cpuid level : 13
 wp      : yes
+
